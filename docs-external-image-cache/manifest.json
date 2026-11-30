@@ -1,7 +1,7 @@
 {
-  "english_markdown_files": 1790,
-  "unique_image_urls": 8498,
-  "downloaded_or_cached": 8469,
+  "english_markdown_files": 1795,
+  "unique_image_urls": 8519,
+  "downloaded_or_cached": 8490,
   "failed": 29,
   "entries": [
     {
@@ -939,6 +939,16 @@
       "sha256": "bcb4d0f1c56e59fb1d892ed7c83fa03fff8bc328cb7ccee314695cf753a2a7b6",
       "source_docs": [
         "reddit/ai-coding/2026-08-24.md"
+      ]
+    },
+    {
+      "url": "https://i.redd.it/0uknc7mp7h4i1.gif",
+      "cache_path": "files/28e9f9c18c3ccce83956b01e0eed213c2ac6c191c997fe71845ea01437ed0151.gif",
+      "content_type": "image/gif",
+      "size": 1328945,
+      "sha256": "f3601c28c803ceb8afced1a7b65bb74f7a44e354e82ce839faeb6eb88cefde52",
+      "source_docs": [
+        "reddit/ai/2026-11-29.md"
       ]
     },
     {
@@ -2553,6 +2563,16 @@
       "sha256": "404f8255445b47a16931761aab6b95f10e80b1f79e1a78f2ac6335649fec73bb",
       "source_docs": [
         "reddit/ai-coding/2026-11-25.md"
+      ]
+    },
+    {
+      "url": "https://i.redd.it/3vfwgu8zml4i1.png",
+      "cache_path": "files/54b01272fe6f2e7f3d0f6d0590a216ca947d3d68d7944b88c572b5f73899f2cf.png",
+      "content_type": "image/png",
+      "size": 233130,
+      "sha256": "d0f0ce9ffce7a812e56b81764825b159f474f17fbb65b9ef89b1539e632f569c",
+      "source_docs": [
+        "reddit/ai/2026-11-29.md"
       ]
     },
     {
@@ -4183,6 +4203,16 @@
       ]
     },
     {
+      "url": "https://i.redd.it/7cqnxglrqk4i1.jpeg",
+      "cache_path": "files/f836d3cda2255ea65f65b3d35a636f74d186809123ccd83182a9cf8af474c1af.jpeg",
+      "content_type": "image/jpeg",
+      "size": 66481,
+      "sha256": "84a6b0c9e41bcba0da304b1fb6e13f1304392bc3ffd7fbe8a4922ad5e15f3f12",
+      "source_docs": [
+        "reddit/ai-coding/2026-11-29.md"
+      ]
+    },
+    {
       "url": "https://i.redd.it/7cyrve9ksm1h1.jpeg",
       "cache_path": "files/184e837a34d5bdb45454035f4e88256eba7f9dee7e8647a97c4c0b54c8cb7cc2.jpeg",
       "content_type": "image/jpeg",
@@ -4201,6 +4231,16 @@
       "sha256": "1e9b32aa799040897bbdb9438e86f2fbf139009db5b42dec49aef81f8990223e",
       "source_docs": [
         "reddit/ai/2026-10-05.md"
+      ]
+    },
+    {
+      "url": "https://i.redd.it/7epapu60ne4i1.gif",
+      "cache_path": "files/3eaaa3481746e05421dee64eb78caca18ced995ada0a8ed2d5fd5f5dcf8eff15.gif",
+      "content_type": "image/gif",
+      "size": 6926570,
+      "sha256": "1e6a13ac31daa2dfdfde0484441a59f64a9c38ca8699cdb107a78db953675f7b",
+      "source_docs": [
+        "reddit/ai/2026-11-29.md"
       ]
     },
     {
@@ -4958,6 +4998,16 @@
       ]
     },
     {
+      "url": "https://i.redd.it/8v9jc6n36l4i1.png",
+      "cache_path": "files/19423fa1b5658ea7a4f87d52e0abe2e0303a81f6626b57eb22f0e15854b41c51.png",
+      "content_type": "image/png",
+      "size": 118461,
+      "sha256": "bb520aaf7ed458487ec8168c1cc32f738f00de0e00da2966b02f7beb04322148",
+      "source_docs": [
+        "reddit/ai-coding/2026-11-29.md"
+      ]
+    },
+    {
       "url": "https://i.redd.it/8w8bssgspu6h1.jpeg",
       "cache_path": "files/4f0dbc52029604eb78c9887c31cc45d806d59fd9e39af341afabba4647d35abf.jpeg",
       "content_type": "image/jpeg",
@@ -5144,6 +5194,16 @@
       ]
     },
     {
+      "url": "https://i.redd.it/948a03nsnb4i1.png",
+      "cache_path": "files/04f892addc49280de947508dffaa5685acb49fbfe8ffdb6c0aa9196a7aa5868a.png",
+      "content_type": "image/png",
+      "size": 126398,
+      "sha256": "af9639e3ac67acc3acc19ecab3f009661c9f05575a357e02ae49b93b18f14986",
+      "source_docs": [
+        "reddit/ai/2026-11-29.md"
+      ]
+    },
+    {
       "url": "https://i.redd.it/94ht2tw9gcgh1.png",
       "cache_path": "files/f5baff35112a1057373a236e0621fdf1aa6785c505539ac35c06046d48cebfb9.png",
       "content_type": "image/png",
@@ -5162,6 +5222,16 @@
       "sha256": "8df61f48ab4d9eef7e77fe3e33ed4934c6c6f96b2e27e37328f039ea7810ae2e",
       "source_docs": [
         "reddit/ai-coding/2026-04-27.md"
+      ]
+    },
+    {
+      "url": "https://i.redd.it/9649vbuifl4i1.png",
+      "cache_path": "files/a2b4be32d27acacab54619cd016f12d8758a8365cb1cf273e410bae693f5a63e.png",
+      "content_type": "image/png",
+      "size": 483855,
+      "sha256": "e7b069b44386ec0bbd95292ee962d48d7881629c4511227d387892978fcc08a8",
+      "source_docs": [
+        "reddit/ai-coding/2026-11-29.md"
       ]
     },
     {
@@ -5214,6 +5284,16 @@
       "source_docs": [
         "reddit/ai-coding/2026-11-22.md",
         "reddit/ai-coding/2026-11-23.md"
+      ]
+    },
+    {
+      "url": "https://i.redd.it/9bckmfrrbc4i1.png",
+      "cache_path": "files/56d598143c12498e14706c3048aea071126ee1ed91bf0c0c4024f08deab465b6.png",
+      "content_type": "image/png",
+      "size": 988346,
+      "sha256": "3f73186c98f7932bb90eb351831bd5bf004b89ece8283b6f3288a05dc5f380ce",
+      "source_docs": [
+        "reddit/ai-agent/2026-11-29.md"
       ]
     },
     {
@@ -5368,6 +5448,16 @@
       "sha256": "f0ff3190793615fecf8cabe7aba35732c7ba7d26a9c4a68547c50b32d4dd679e",
       "source_docs": [
         "reddit/ai-coding/2026-08-26.md"
+      ]
+    },
+    {
+      "url": "https://i.redd.it/9mxworp6te4i1.png",
+      "cache_path": "files/ad04a114723a485e766874b6a6688ca88a3ca49aa4e7fd514810e562fa49f4f5.png",
+      "content_type": "image/png",
+      "size": 217474,
+      "sha256": "005299403435657c4269d89cf58500e226c641a4ae2ff3048857496300dcc5d6",
+      "source_docs": [
+        "reddit/ai/2026-11-29.md"
       ]
     },
     {
@@ -7352,7 +7442,8 @@
       "size": 98072,
       "sha256": "897039c1de170c9cf446ea0135f96cc65d7511a111132e516514b4b494eab7dd",
       "source_docs": [
-        "reddit/ai/2026-11-28.md"
+        "reddit/ai/2026-11-28.md",
+        "reddit/ai/2026-11-29.md"
       ]
     },
     {
@@ -9010,6 +9101,16 @@
       "sha256": "dccc926b6364fe2b5c42a678267162ceee8faa35f5cfffa535d67ae0902b3536",
       "source_docs": [
         "reddit/ai/2026-10-08.md"
+      ]
+    },
+    {
+      "url": "https://i.redd.it/gmcqabr7ef4i1.png",
+      "cache_path": "files/ebbe440609189b0faed460bf59e8256587a0ac39efb37cd51b3f3f5214dc02ba.png",
+      "content_type": "image/png",
+      "size": 78487,
+      "sha256": "91a249838f8a2ca0a9dd59de261c26740e9d6072ee62bd04fd55776aa7f696fa",
+      "source_docs": [
+        "reddit/ai/2026-11-29.md"
       ]
     },
     {
@@ -11533,7 +11634,8 @@
       "size": 355542,
       "sha256": "1ae4d4ca312f4dd50797d4b4909a3ea50fcb7785d53b8664d9b5b2bdb1d15ce7",
       "source_docs": [
-        "reddit/ai/2026-11-28.md"
+        "reddit/ai/2026-11-28.md",
+        "reddit/ai/2026-11-29.md"
       ]
     },
     {
@@ -14160,6 +14262,16 @@
       ]
     },
     {
+      "url": "https://i.redd.it/q3l0ep3tsf4i1.gif",
+      "cache_path": "files/e0f788f4aa2e1d663012523eb82762ff5be91bc27f6bd86b57cbe675605a0788.gif",
+      "content_type": "image/gif",
+      "size": 59766436,
+      "sha256": "9f65b500bfad4f68d9730751ab4ea6bcaf4b26c7665208864d6e07348fe418a8",
+      "source_docs": [
+        "reddit/ai/2026-11-29.md"
+      ]
+    },
+    {
       "url": "https://i.redd.it/q47gejq4beth1.png",
       "cache_path": "files/d8104e712d0985e48e4f66a278a0c403f11655698278bae24d094ecb64fc0de6.png",
       "content_type": "image/png",
@@ -15300,6 +15412,16 @@
       ]
     },
     {
+      "url": "https://i.redd.it/si2f65ubad4i1.jpeg",
+      "cache_path": "files/e885c211d1ac29a128a9093a269b8d19a16a88e8dfb993baf66e26c8ec7e6cb8.jpeg",
+      "content_type": "image/jpeg",
+      "size": 38699,
+      "sha256": "c7c6c7458cf9783766511e2b6fcd2c3462cc582777364fdb587521c1bbf96438",
+      "source_docs": [
+        "reddit/ai-coding/2026-11-29.md"
+      ]
+    },
+    {
       "url": "https://i.redd.it/sicb3x6hg5vg1.png",
       "cache_path": "files/b6b7ca978a1b661d819c41aec90f8b82267fb1a0776b16a87b1c6b40e465ded0.png",
       "content_type": "image/png",
@@ -15328,6 +15450,16 @@
       "sha256": "6ffcfb9115d908b2763c81a486a02cb8d71561b922fab9d36b8dcd91fc786a05",
       "source_docs": [
         "reddit/ai-agent/2026-06-03.md"
+      ]
+    },
+    {
+      "url": "https://i.redd.it/sm6f493val4i1.png",
+      "cache_path": "files/b267b05d6b01f351a5693170e5c2ae79451fda801d9e0d54c0e279e446781ffa.png",
+      "content_type": "image/png",
+      "size": 134139,
+      "sha256": "f217a01cc461805ead6feef43d1c3f5704bdf10f85669a0aa9d05589b208fee3",
+      "source_docs": [
+        "reddit/ai/2026-11-29.md"
       ]
     },
     {
@@ -15484,6 +15616,16 @@
       "sha256": "9e3a938aae8ed704063a04e90230310f7c879dc679ad1d93c9e3a7057f122e46",
       "source_docs": [
         "reddit/ai/2026-04-14.md"
+      ]
+    },
+    {
+      "url": "https://i.redd.it/swesy2y2qg4i1.jpeg",
+      "cache_path": "files/0c7b81a9ce93896124687602b26aa97b0d6b65ce3f9b4c59f82c7c7c0cff42d1.jpeg",
+      "content_type": "image/jpeg",
+      "size": 103971,
+      "sha256": "88f9ae9a642e8b4484d245149257f1318bea8b4b92ad68825e41ba34f946b298",
+      "source_docs": [
+        "reddit/ai/2026-11-29.md"
       ]
     },
     {
@@ -17238,7 +17380,8 @@
       "size": 1421259,
       "sha256": "85f76a478b28a0f322fac9155f3db5b855244a85ed4682ef895a3181aa625286",
       "source_docs": [
-        "reddit/ai/2026-11-28.md"
+        "reddit/ai/2026-11-28.md",
+        "reddit/ai/2026-11-29.md"
       ]
     },
     {
@@ -19888,7 +20031,8 @@
         "youtube/ai/2026-11-25.md",
         "youtube/ai/2026-11-26.md",
         "youtube/ai/2026-11-27.md",
-        "youtube/ai/2026-11-28.md"
+        "youtube/ai/2026-11-28.md",
+        "youtube/ai/2026-11-29.md"
       ]
     },
     {
@@ -24139,7 +24283,8 @@
       "size": 128014,
       "sha256": "b48b0a3594e2e57cbd34d649dd7cfffb11b36c11b8039fb339dd5eeb308ce2ab",
       "source_docs": [
-        "youtube/ai/2026-11-28.md"
+        "youtube/ai/2026-11-28.md",
+        "youtube/ai/2026-11-29.md"
       ]
     },
     {
@@ -25343,6 +25488,16 @@
       "sha256": "bdd04c81d51cdc86624149b50eb5095bd4649b5edc674a2098ba2cc75719f1cf",
       "source_docs": [
         "youtube/ai/2026-06-30.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/RNuceOMbUuo/maxresdefault.jpg",
+      "cache_path": "files/2c7ddb428d555b87997896ec58e799ffe00ea0da35605f79ecb80677de97edd7.jpg",
+      "content_type": "image/jpeg",
+      "size": 171438,
+      "sha256": "dd670202c7ed7922b95ea128800d0e18c0426234e3f287900617f17ad3098f9f",
+      "source_docs": [
+        "youtube/ai/2026-11-29.md"
       ]
     },
     {
@@ -26865,6 +27020,16 @@
       ]
     },
     {
+      "url": "https://i.ytimg.com/vi/XfmEi_Md9kY/maxresdefault.jpg",
+      "cache_path": "files/a115cb33a0001841dd71ecdbc62523f0bd45498c7b8a1f53d4a4df310b0235b9.jpg",
+      "content_type": "image/jpeg",
+      "size": 232460,
+      "sha256": "f0e1b6a9eca29ab960e8d5b77f1a60fa73fd026044e0cdae119384d4a6e3fe27",
+      "source_docs": [
+        "youtube/ai/2026-11-29.md"
+      ]
+    },
+    {
       "url": "https://i.ytimg.com/vi/XkKYUnhomWQ/maxresdefault.jpg",
       "cache_path": "files/baee202502663244de68eb16c351beeb59d1b3885f8d00f34a38816f5f451ea6.jpg",
       "content_type": "image/jpeg",
@@ -26991,7 +27156,8 @@
         "youtube/ai/2026-11-22.md",
         "youtube/ai/2026-11-23.md",
         "youtube/ai/2026-11-26.md",
-        "youtube/ai/2026-11-27.md"
+        "youtube/ai/2026-11-27.md",
+        "youtube/ai/2026-11-29.md"
       ]
     },
     {
@@ -27494,7 +27660,8 @@
       "size": 231593,
       "sha256": "826553aada4392fb1c2a0f6650f5be012cd1cc9131bc0bdf463c1e48a08540c0",
       "source_docs": [
-        "youtube/ai/2026-11-28.md"
+        "youtube/ai/2026-11-28.md",
+        "youtube/ai/2026-11-29.md"
       ]
     },
     {
@@ -29380,6 +29547,16 @@
       ]
     },
     {
+      "url": "https://i.ytimg.com/vi/iR4Cy-RURbo/maxresdefault.jpg",
+      "cache_path": "files/4b8e0b7efab7d23cdf0ac8f0b448279e17134e3ed28aa34ae923a48b13e204a9.jpg",
+      "content_type": "image/jpeg",
+      "size": 120853,
+      "sha256": "4100fc62a08533026fc98d0911c339007e21c860a8ec96928804ccdbd6f86501",
+      "source_docs": [
+        "youtube/ai/2026-11-29.md"
+      ]
+    },
+    {
       "url": "https://i.ytimg.com/vi/iR7_57lJOz8/maxresdefault.jpg",
       "cache_path": "files/1aa0877c3e27b2c65b0a752303f0eb75b2a550d25639a191c60fd8bc62eda931.jpg",
       "content_type": "image/jpeg",
@@ -31027,7 +31204,8 @@
       "source_docs": [
         "youtube/ai/2026-11-24.md",
         "youtube/ai/2026-11-25.md",
-        "youtube/ai/2026-11-26.md"
+        "youtube/ai/2026-11-26.md",
+        "youtube/ai/2026-11-29.md"
       ]
     },
     {
@@ -31521,6 +31699,16 @@
       "sha256": "56b5d8ba9b24f284a80b928cff2a9143414ff018cc5f17c1ee8f6f9600824c1f",
       "source_docs": [
         "youtube/ai/2026-10-22.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/tMtWlm5HdsM/maxresdefault.jpg",
+      "cache_path": "files/40b0b69bf09a3a8a79e2fe35239132adaf0210e046b052635b74b441d2b7de4e.jpg",
+      "content_type": "image/jpeg",
+      "size": 279843,
+      "sha256": "4eba77ab9a9281f38b48d445dfbf6d4079954592509f89593415e10b257a8919",
+      "source_docs": [
+        "youtube/ai/2026-11-29.md"
       ]
     },
     {
@@ -32050,6 +32238,16 @@
       "sha256": "d1c27db906f062ddce77e64f919689f90c3000cb2b21b6de8fba4f638c7cded9",
       "source_docs": [
         "youtube/ai/2026-10-24.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/vcrudqu67e8/maxresdefault.jpg",
+      "cache_path": "files/2618f625adfe22b8fcd378b608e6a44039ac5e07b6eeda40c8ef237ce42bb891.jpg",
+      "content_type": "image/jpeg",
+      "size": 191254,
+      "sha256": "e19437875f226e606adaee03fabf0e0f70a27c07cb3dc5101a917ac0b042039f",
+      "source_docs": [
+        "youtube/ai/2026-11-29.md"
       ]
     },
     {
@@ -73420,7 +73618,8 @@
       "size": 55201,
       "sha256": "831ca9fb48d39ccafe5660daf779a68fa0432c34fcc72d7dbad91479588d47dc",
       "source_docs": [
-        "reddit/ai-agent/2026-11-28.md"
+        "reddit/ai-agent/2026-11-28.md",
+        "reddit/ai-agent/2026-11-29.md"
       ]
     },
     {
@@ -74228,6 +74427,16 @@
       "source_docs": [
         "reddit/ai-coding/2026-08-14.md",
         "reddit/ai-coding/2026-08-15.md"
+      ]
+    },
+    {
+      "url": "https://preview.redd.it/49r4l0e0gl4i1.png?width=937&format=png&auto=webp&s=e344271ebc9ad0edaf20b2b3c34863607b4a6655",
+      "cache_path": "files/8282aed289ff44ba0be8d4d089fbd306e834be57a285e9a03e19a78d7b80e456.png",
+      "content_type": "image/png",
+      "size": 51425,
+      "sha256": "a6e62e4eacad0ae1a6a021221a4b7a68ca8991b667ca322b943cc515fe0b3023",
+      "source_docs": [
+        "reddit/ai/2026-11-29.md"
       ]
     },
     {
@@ -76092,6 +76301,16 @@
       "source_docs": [
         "reddit/ai-coding/2026-05-12.md",
         "reddit/ai-coding/2026-05-13.md"
+      ]
+    },
+    {
+      "url": "https://preview.redd.it/92soqt1mfd4i1.jpeg?width=1179&format=pjpg&auto=webp&s=ae4a2862bf7461a7b6357b6a54362414e5f61c62",
+      "cache_path": "files/c0f741a27968891843a88eeb11593268c2ee03d86dd1abd42a0f9c550c3332ff.jpeg",
+      "content_type": "image/jpeg",
+      "size": 98928,
+      "sha256": "4da59238d50f02ce1763ddb5db57dc6fc8375cae1676c81a2ed1ab9125a251fe",
+      "source_docs": [
+        "reddit/ai/2026-11-29.md"
       ]
     },
     {
@@ -83922,7 +84141,8 @@
       "size": 203348,
       "sha256": "d26d60d676e4cdf3311c50ab8033923e3d033c7ccbc50b9d5458d2b3771c677d",
       "source_docs": [
-        "reddit/ai-agent/2026-11-28.md"
+        "reddit/ai-agent/2026-11-28.md",
+        "reddit/ai-agent/2026-11-29.md"
       ]
     },
     {
