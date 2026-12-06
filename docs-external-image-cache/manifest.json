@@ -1,7 +1,7 @@
 {
-  "english_markdown_files": 1820,
-  "unique_image_urls": 8639,
-  "downloaded_or_cached": 8609,
+  "english_markdown_files": 1824,
+  "unique_image_urls": 8660,
+  "downloaded_or_cached": 8630,
   "failed": 30,
   "entries": [
     {
@@ -5448,6 +5448,16 @@
       "sha256": "05aca3c2ece0a9eeacb75110d7083c42250b49d9f1be281f3f1a30a54a0487a5",
       "source_docs": [
         "reddit/ai-agent/2026-07-12.md"
+      ]
+    },
+    {
+      "url": "https://i.redd.it/9ftg781lxl5i1.jpeg",
+      "cache_path": "files/f32a6a83f401358a8b6fbc7ea923c1eb3f368977571db943771ed651fe5cfa01.jpeg",
+      "content_type": "image/jpeg",
+      "size": 12353,
+      "sha256": "55d942aa66fab3300e011291979a53ba55b35e6f6612f0b0ca2077ec168ec19d",
+      "source_docs": [
+        "reddit/ai-coding/2026-12-05.md"
       ]
     },
     {
@@ -14601,6 +14611,16 @@
       ]
     },
     {
+      "url": "https://i.redd.it/q33qcvke4o5i1.png",
+      "cache_path": "files/95d27da030bdff7a7b95b80cfc3b5072c9951209c930af62db34a84b364bb97b.png",
+      "content_type": "image/png",
+      "size": 45165,
+      "sha256": "d31c9e51b3730f2b48b8f0d49f9d2b754497741593c264b208b13f3c92618baf",
+      "source_docs": [
+        "reddit/ai-agent/2026-12-05.md"
+      ]
+    },
+    {
       "url": "https://i.redd.it/q3b7s3pnv2sh1.png",
       "cache_path": "files/d1cc9c04b413f2320927f7330888d18839925d10e82fc7260965248be1289460.png",
       "content_type": "image/png",
@@ -18484,6 +18504,16 @@
       ]
     },
     {
+      "url": "https://i.redd.it/xcl0q9jx6k5i1.jpeg",
+      "cache_path": "files/02ce6ec592ca667a6b749d165aaf44270f6ba5f73b607f0c89b0ee8008f0db58.jpeg",
+      "content_type": "image/jpeg",
+      "size": 294557,
+      "sha256": "e8831141426b20a6911794a38399b7810fc716c671249b56cad9f086b1098c05",
+      "source_docs": [
+        "reddit/ai-coding/2026-12-05.md"
+      ]
+    },
+    {
       "url": "https://i.redd.it/xd7uw1adbe3h1.jpeg",
       "cache_path": "files/99afbdad1bc55db52106421aa7a6922e423048d27f4f84d21925ed3fd6585f34.jpeg",
       "content_type": "image/jpeg",
@@ -19957,6 +19987,16 @@
       ]
     },
     {
+      "url": "https://i.ytimg.com/vi/-JbW3oSuPBY/maxresdefault.jpg",
+      "cache_path": "files/d1b73ad81568d11e477e897d9bd2687ede8d55a47375de7842350e80aaaa771e.jpg",
+      "content_type": "image/jpeg",
+      "size": 178911,
+      "sha256": "3025b49b50cf541209f9a9285d45b1fa706db403acddc1371f59f8066808e176",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
+      ]
+    },
+    {
       "url": "https://i.ytimg.com/vi/-M62vWrZh54/maxresdefault.jpg",
       "cache_path": "files/f97315c4d59bd8d6987ea3ba73c8450c34e9277cc89f705b7760bb9ef32b7e1d.jpg",
       "content_type": "image/jpeg",
@@ -20293,7 +20333,8 @@
       "size": 187073,
       "sha256": "ec6d7e02aa93ca507417c3e12f2ae32bb868fceee844fcd819e677bef2fb4434",
       "source_docs": [
-        "youtube/ai/2026-12-04.md"
+        "youtube/ai/2026-12-04.md",
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -20540,7 +20581,8 @@
         "youtube/ai/2026-12-01.md",
         "youtube/ai/2026-12-02.md",
         "youtube/ai/2026-12-03.md",
-        "youtube/ai/2026-12-04.md"
+        "youtube/ai/2026-12-04.md",
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -20912,7 +20954,8 @@
         "youtube/ai/2026-11-28.md",
         "youtube/ai/2026-12-01.md",
         "youtube/ai/2026-12-02.md",
-        "youtube/ai/2026-12-04.md"
+        "youtube/ai/2026-12-04.md",
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -21204,6 +21247,16 @@
       "sha256": "24b77a7c8ffb729b7cc4d5f8253ae431aae4bfdc784f08fd4623351e713e4618",
       "source_docs": [
         "youtube/ai/2026-11-21.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/4neHPmU1Cdw/maxresdefault.jpg",
+      "cache_path": "files/2c0a224883ff3f15553eb4ee5a2f27f268d39c2579b13d737b8630bf6a4cec5e.jpg",
+      "content_type": "image/jpeg",
+      "size": 177887,
+      "sha256": "9c7b402f6005c88b4b34979114edeb20f70b286da7709d8403ce91ff0293bdd8",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -21658,6 +21711,16 @@
       ]
     },
     {
+      "url": "https://i.ytimg.com/vi/6esLwYuP-3Y/maxresdefault.jpg",
+      "cache_path": "files/06a276ff0475d0d3d80e03d91e8d12f1ca197b87296403dece2d13a34083ec8e.jpg",
+      "content_type": "image/jpeg",
+      "size": 251621,
+      "sha256": "437cfdff2c0a8d762f3426aab1f9193195cfe6aaef08f9c43fe6c5eda307f45f",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
+      ]
+    },
+    {
       "url": "https://i.ytimg.com/vi/6kDTRI0Ew34/maxresdefault.jpg",
       "cache_path": "files/d06670195247736afcd67115b12b21c1caa41861236af0d87469652d9cc971b2.jpg",
       "content_type": "image/jpeg",
@@ -22075,6 +22138,16 @@
       ]
     },
     {
+      "url": "https://i.ytimg.com/vi/8cUZRkNxOHU/maxresdefault.jpg",
+      "cache_path": "files/68dce82d35ac1fed7800021e53a1f3b5632a6faa4c358463287f4041c73e0c85.jpg",
+      "content_type": "image/jpeg",
+      "size": 245348,
+      "sha256": "4d5360a83dae1fdfe85605bfca4d72bae4339a246a20d90c6bcb8c43baa8767a",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
+      ]
+    },
+    {
       "url": "https://i.ytimg.com/vi/8g0ZOHKR77M/maxresdefault.jpg",
       "cache_path": "files/275782b417f6949d5942b54fc20a7a52b01cef55eb33e288b6392b54f803f268.jpg",
       "content_type": "image/jpeg",
@@ -22227,6 +22300,16 @@
       "source_docs": [
         "youtube/ai/2026-07-25.md",
         "youtube/ai/2026-07-26.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/9OCjtX42iVs/maxresdefault.jpg",
+      "cache_path": "files/8f1bb344e15a8bdbff0584fc5019977a7a7a655353c171eade7605f4521c7a05.jpg",
+      "content_type": "image/jpeg",
+      "size": 166792,
+      "sha256": "471bf403690e2cb78868123d160c63f1d241f7a43f33f6237805a9b755ff91ca",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -22853,6 +22936,16 @@
       ]
     },
     {
+      "url": "https://i.ytimg.com/vi/CLrmLIPKkpw/maxresdefault.jpg",
+      "cache_path": "files/4d02dd36e79d1517ea0d9933762f60e84f980edc50c8a5d1543db0ac2f98c105.jpg",
+      "content_type": "image/jpeg",
+      "size": 145300,
+      "sha256": "53ab1f02e93205bd2e3136f6cd3597eca3de72be2795b8f86e3566b6b7f77626",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
+      ]
+    },
+    {
       "url": "https://i.ytimg.com/vi/CRYLJH-myKE/maxresdefault.jpg",
       "cache_path": "files/9c52a0a62d0737239ebbbf346f4cf10c74c694b6a34d25fe830035aa8c8abe0f.jpg",
       "content_type": "image/jpeg",
@@ -22871,7 +22964,8 @@
       "size": 222450,
       "sha256": "261ca4cd6bee9416865d28e5d1699a398b565ce04ea0e2af8b5dc9c3fb169c83",
       "source_docs": [
-        "youtube/ai/2026-12-03.md"
+        "youtube/ai/2026-12-03.md",
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -22941,6 +23035,16 @@
         "youtube/ai/2026-10-28.md",
         "youtube/ai/2026-10-30.md",
         "youtube/ai/2026-10-31.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/CpDHNgTQhT4/maxresdefault.jpg",
+      "cache_path": "files/db243a8d03ed2c25bc931a3ccb040751a3f9419beb65f5b3fffa1d52186f5657.jpg",
+      "content_type": "image/jpeg",
+      "size": 160228,
+      "sha256": "40b73e3ccee07b19f5843c8cce87ed3453da09739573f38c4edb8461d958cd3c",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -23170,6 +23274,16 @@
       "source_docs": [
         "youtube/ai/2026-09-21.md",
         "youtube/ai/2026-09-26.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/DvM1qo4ggHg/maxresdefault.jpg",
+      "cache_path": "files/891295f94cb77356c1e573017a5c84ef351776a9bb950304260a3115393d68fb.jpg",
+      "content_type": "image/jpeg",
+      "size": 87380,
+      "sha256": "510d170a0a63de1484e7c668f591c365026188b220dc19bcf94daedbef214d32",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -24626,7 +24740,8 @@
         "youtube/ai/2026-11-25.md",
         "youtube/ai/2026-11-27.md",
         "youtube/ai/2026-11-28.md",
-        "youtube/ai/2026-12-02.md"
+        "youtube/ai/2026-12-02.md",
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -25721,6 +25836,16 @@
       "sha256": "0d26b1824e0b1852e75b673d05a37c68c3288684699654a83b16fced06a59491",
       "source_docs": [
         "youtube/ai/2026-09-16.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/Pf0puZvdFxM/maxresdefault.jpg",
+      "cache_path": "files/a991904ef8bff744a3d72b6fa4c4bda4659d61b79417dd98b93c85edae670baa.jpg",
+      "content_type": "image/jpeg",
+      "size": 317649,
+      "sha256": "f8602b397ba347f509c7284ff6bc72ab1b7fd0843a7addef540c7e42812dc627",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -27892,6 +28017,16 @@
       ]
     },
     {
+      "url": "https://i.ytimg.com/vi/YlZbQdPOAJM/maxresdefault.jpg",
+      "cache_path": "files/5f4f269f4c42d906616b5e93cf966c50e7ff52144e8bf0c201317cfc00dc6e63.jpg",
+      "content_type": "image/jpeg",
+      "size": 217080,
+      "sha256": "1ba8c53a17b034eb7500244847db811362bccc398da3c5a27df5455e878a3b72",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
+      ]
+    },
+    {
       "url": "https://i.ytimg.com/vi/YvW8AOwQvU0/maxresdefault.jpg",
       "cache_path": "files/76cad0c54af8a083255325da1b5562549b812c40113c1fb4cd3f0bbfdceb5192.jpg",
       "content_type": "image/jpeg",
@@ -28204,7 +28339,8 @@
       "size": 116878,
       "sha256": "9ae4e88a9569814f574ebf9f044a7663d08968f691c6f290bf2d55308f9ec8e6",
       "source_docs": [
-        "youtube/ai/2026-12-04.md"
+        "youtube/ai/2026-12-04.md",
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -28316,7 +28452,8 @@
         "youtube/ai/2026-11-30.md",
         "youtube/ai/2026-12-01.md",
         "youtube/ai/2026-12-02.md",
-        "youtube/ai/2026-12-04.md"
+        "youtube/ai/2026-12-04.md",
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -28843,6 +28980,16 @@
       "sha256": "7aab6aca4669b62dd4b11bab34a8b5e6ef80a328fa115f8fb098b2343dc0c234",
       "source_docs": [
         "youtube/ai/2026-08-03.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/bc3JoHH-7lA/maxresdefault.jpg",
+      "cache_path": "files/cecb0d2b154e1be5dd479d183df7ee49fc5d61b5c0b90e6d08b9d585a60eaff1.jpg",
+      "content_type": "image/jpeg",
+      "size": 223956,
+      "sha256": "6b64671930cd2dda2a2d77d0de31b47eb829fa5449a66fe5765d7ec711373d1e",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -29617,6 +29764,16 @@
       ]
     },
     {
+      "url": "https://i.ytimg.com/vi/fVa4583Iopw/maxresdefault.jpg",
+      "cache_path": "files/95f49e30a875ea4e3db6d656cf5b9ecaccdfc2b6673b064d67e7f6351e3ca621.jpg",
+      "content_type": "image/jpeg",
+      "size": 81059,
+      "sha256": "0c20ead256d940ecc4f7b6b04e5fdcbcace1dd47852eb09f217d5ea08516a7c3",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
+      ]
+    },
+    {
       "url": "https://i.ytimg.com/vi/fWZylhIHF9w/maxresdefault.jpg",
       "cache_path": "files/b43ec6ddf79d402ec27e0a6aa7e0365591c73a9a2fd8b4e8230ff9657e200705.jpg",
       "content_type": "image/jpeg",
@@ -29989,7 +30146,8 @@
         "youtube/ai/2026-12-01.md",
         "youtube/ai/2026-12-02.md",
         "youtube/ai/2026-12-03.md",
-        "youtube/ai/2026-12-04.md"
+        "youtube/ai/2026-12-04.md",
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -30108,6 +30266,16 @@
       "sha256": "4d525343853da8845b863743a3bde0548bbebf88d4253c8fa02907db3776b22f",
       "source_docs": [
         "youtube/ai/2026-07-13.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/hSx3A2cV198/maxresdefault.jpg",
+      "cache_path": "files/25920fe75c9cb4abcd079c68bc64ec98c77c27817ed85a040de14c8ff6cda810.jpg",
+      "content_type": "image/jpeg",
+      "size": 136576,
+      "sha256": "50034c16a8e8463c8ca013161f1c93b791297f7223772820f1112ea108d8d5cd",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -30236,6 +30404,16 @@
       ]
     },
     {
+      "url": "https://i.ytimg.com/vi/iA0ns69dZGM/maxresdefault.jpg",
+      "cache_path": "files/cd57200da8953e84f7f661a571e11635ab5f37614457dd30a09bd0c443d5eb9b.jpg",
+      "content_type": "image/jpeg",
+      "size": 149083,
+      "sha256": "c17fa574720839da7768758e33ed07d7184f181f992ca0f15542e8adb1003a61",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
+      ]
+    },
+    {
       "url": "https://i.ytimg.com/vi/iFYF_e1GSGI/maxresdefault.jpg",
       "cache_path": "files/e37cc972131cc52e0a91f4d5fa80bfaffab7cb7979d4f5f700956f5603b22913.jpg",
       "content_type": "image/jpeg",
@@ -30313,7 +30491,8 @@
       "source_docs": [
         "youtube/ai/2026-11-30.md",
         "youtube/ai/2026-12-02.md",
-        "youtube/ai/2026-12-04.md"
+        "youtube/ai/2026-12-04.md",
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -30903,7 +31082,8 @@
       "size": 119251,
       "sha256": "8c779c766dd179c45750056d25d6cb2b8197c621dd32b9261f7b4f3b2317a389",
       "source_docs": [
-        "youtube/ai/2026-12-03.md"
+        "youtube/ai/2026-12-03.md",
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -31105,6 +31285,16 @@
       ]
     },
     {
+      "url": "https://i.ytimg.com/vi/mFEG2aFoeYA/maxresdefault.jpg",
+      "cache_path": "files/a51439b7abe541f51fd2e0a588244bbdcd6bdaaa8f1454c69149f9cc3e42ddcc.jpg",
+      "content_type": "image/jpeg",
+      "size": 149212,
+      "sha256": "781412dcbb93f5987341eb71e1e72cfce32b1bf5d1802b2c014eb348ddb3df6a",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
+      ]
+    },
+    {
       "url": "https://i.ytimg.com/vi/mIL4sZa8M0E/maxresdefault.jpg",
       "cache_path": "files/b6a5988e0c24a54a3c67f7f0febce46ce1de152dd33f8c80b196e891a037c14c.jpg",
       "content_type": "image/jpeg",
@@ -31180,6 +31370,16 @@
       "sha256": "18b25224c0532e33db2748b65530f0ee1e9ce1b44e586884636bfcafdbf46867",
       "source_docs": [
         "youtube/ai/2026-09-09.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/mj8bAWEsiHc/maxresdefault.jpg",
+      "cache_path": "files/fa17b5dca4250da26e9a8df060d9e6ec4e25514666d2df79df71ef3441dc3044.jpg",
+      "content_type": "image/jpeg",
+      "size": 111864,
+      "sha256": "4bebcc5ca286da2411ff1d961879b3a0e02bbfd7d45f82bbdcd602f2c50f2d88",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -31870,6 +32070,16 @@
       ]
     },
     {
+      "url": "https://i.ytimg.com/vi/q90cWKfItQU/maxresdefault.jpg",
+      "cache_path": "files/209f7b762321b47b58edf8d4db89bcc0ab0c50676843ada14d85e46ba02a30ba.jpg",
+      "content_type": "image/jpeg",
+      "size": 110339,
+      "sha256": "20b3988278f723e622946fa52194293f583bf67704dfa2adde4f19fd50ae12c1",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
+      ]
+    },
+    {
       "url": "https://i.ytimg.com/vi/q9tpIc8PVKM/maxresdefault.jpg",
       "cache_path": "files/8d52c10f6dd6fe1eee4cb4afeedf5055212a61fdf517057f36f9ffbe4ab2704d.jpg",
       "content_type": "image/jpeg",
@@ -31899,7 +32109,8 @@
       "size": 234506,
       "sha256": "5186799fe85cdeab777ef4d42d318d964294573205e994c29b94bae454f9f676",
       "source_docs": [
-        "youtube/ai/2026-12-04.md"
+        "youtube/ai/2026-12-04.md",
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
@@ -31922,6 +32133,16 @@
       "source_docs": [
         "youtube/ai/2026-06-28.md",
         "youtube/ai/2026-06-30.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/qDEP08uoZ94/maxresdefault.jpg",
+      "cache_path": "files/375a5ec06c3e3c476a1763597a25d7bd9348ae0d868b03c3595f9e5ed73cc4c6.jpg",
+      "content_type": "image/jpeg",
+      "size": 215954,
+      "sha256": "425de66cb57b2f908a6a006d004671f48cab7b7185eea5f3d76edb8abf0d7b6f",
+      "source_docs": [
+        "youtube/ai/2026-12-05.md"
       ]
     },
     {
