@@ -1,8 +1,8 @@
 {
-  "english_markdown_files": 1841,
-  "unique_image_urls": 8739,
-  "downloaded_or_cached": 8709,
-  "failed": 30,
+  "english_markdown_files": 1846,
+  "unique_image_urls": 8749,
+  "downloaded_or_cached": 8718,
+  "failed": 31,
   "entries": [
     {
       "url": "http://ricapar.net/ClawDOS/docs/images/agent-at-work.png",
@@ -9379,7 +9379,8 @@
       "size": 188215,
       "sha256": "5938edbef4a5ac73415df54355605d7bdf48a81a7df2720126b8251e476175d6",
       "source_docs": [
-        "reddit/ai-coding/2026-12-08.md"
+        "reddit/ai-coding/2026-12-08.md",
+        "reddit/ai-coding/2026-12-09.md"
       ]
     },
     {
@@ -20524,7 +20525,8 @@
       "size": 166949,
       "sha256": "7126301b7bdecc54d1ec4b7cedca876511ef3f55793dd9ef15910eaf991d8005",
       "source_docs": [
-        "youtube/ai/2026-12-08.md"
+        "youtube/ai/2026-12-08.md",
+        "youtube/ai/2026-12-09.md"
       ]
     },
     {
@@ -21820,6 +21822,16 @@
       "sha256": "2bed367a77c430d7b7c9b4dad3684c4318f3118070b56029c0310a81e5ad46b5",
       "source_docs": [
         "youtube/ai/2026-08-07.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/69lmLakvDdE/maxresdefault.jpg",
+      "cache_path": "files/bee855df9a65ee08181815222b78f6ad3e1d76d1329c516ed59dbcf5e05c5413.jpg",
+      "content_type": "image/jpeg",
+      "size": 118689,
+      "sha256": "6870667f546735688cf624d3dfa11dfd7314c5e78d8d7dd89b1da1205926813e",
+      "source_docs": [
+        "youtube/ai/2026-12-09.md"
       ]
     },
     {
@@ -23204,7 +23216,8 @@
       "source_docs": [
         "youtube/ai/2026-12-03.md",
         "youtube/ai/2026-12-05.md",
-        "youtube/ai/2026-12-08.md"
+        "youtube/ai/2026-12-08.md",
+        "youtube/ai/2026-12-09.md"
       ]
     },
     {
@@ -26254,6 +26267,16 @@
       ]
     },
     {
+      "url": "https://i.ytimg.com/vi/QJu1oiOAlzw/maxresdefault.jpg",
+      "cache_path": "files/b92cbb4e801ffb07c52012b308ed1b62296c1ae348db5d56f9f2f65a58308d0f.jpg",
+      "content_type": "image/jpeg",
+      "size": 242463,
+      "sha256": "97b96e3a375e775a8ce5c7e929a2f4cf3ac36abb0dbc01c8c974b3450d7e9c6b",
+      "source_docs": [
+        "youtube/ai/2026-12-09.md"
+      ]
+    },
+    {
       "url": "https://i.ytimg.com/vi/QRVz697rEx0/maxresdefault.jpg",
       "cache_path": "files/20a3850095db6b670d8dec50348483019a133b3146cd0aa87cf574848a15bb74.jpg",
       "content_type": "image/jpeg",
@@ -28784,7 +28807,8 @@
         "youtube/ai/2026-12-05.md",
         "youtube/ai/2026-12-06.md",
         "youtube/ai/2026-12-07.md",
-        "youtube/ai/2026-12-08.md"
+        "youtube/ai/2026-12-08.md",
+        "youtube/ai/2026-12-09.md"
       ]
     },
     {
@@ -29082,6 +29106,16 @@
         "youtube/ai/2026-11-21.md",
         "youtube/ai/2026-11-22.md",
         "youtube/ai/2026-11-24.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/aqgiE1YrVO4/maxresdefault.jpg",
+      "cache_path": "files/9fd6324fbdb195093d4141324188ea472bc4a7f56034112e6e2001eb550ca11a.jpg",
+      "content_type": "image/jpeg",
+      "size": 159286,
+      "sha256": "a55a9f1ad25712000ea62b9ffa6abe2374d8ea1e6f61fe8cd73c00b33b3791b3",
+      "source_docs": [
+        "youtube/ai/2026-12-09.md"
       ]
     },
     {
@@ -29561,6 +29595,16 @@
       "sha256": "f680c2ab50dd0cacd3696857d6c021242186b3e3aa2a159ccad23b9958e6d18d",
       "source_docs": [
         "youtube/ai/2026-09-17.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/cviYX4MYPKA/maxresdefault.jpg",
+      "cache_path": "files/c045f11b4024765007b9ed9b6e9e573f406f34898e58eeaedde3868edf90791b.jpg",
+      "content_type": "image/jpeg",
+      "size": 156306,
+      "sha256": "82cd443306c45d149f794a25ee985db41b52d734adf067736e815211df173139",
+      "source_docs": [
+        "youtube/ai/2026-12-09.md"
       ]
     },
     {
@@ -30560,7 +30604,8 @@
       "sha256": "0f1cc700a468afa41d4535f5566348a1852bf30ae8206532a7dec2e00132dd2b",
       "source_docs": [
         "youtube/ai/2026-11-30.md",
-        "youtube/ai/2026-12-08.md"
+        "youtube/ai/2026-12-08.md",
+        "youtube/ai/2026-12-09.md"
       ]
     },
     {
@@ -30737,6 +30782,16 @@
         "youtube/ai/2026-09-13.md",
         "youtube/ai/2026-09-23.md",
         "youtube/ai/2026-09-24.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/i5yQQQp8x9Q/maxresdefault.jpg",
+      "cache_path": "files/118e2d971c72427dd419e8e2e505ef5b490fefdea13ceb9ebef8bf2c028d0d77.jpg",
+      "content_type": "image/jpeg",
+      "size": 141998,
+      "sha256": "fd72d9aca2c8520b7c6a903023cee85b8d21dad15833c16da05eb1e0b9540f04",
+      "source_docs": [
+        "youtube/ai/2026-12-09.md"
       ]
     },
     {
@@ -31658,6 +31713,16 @@
       ]
     },
     {
+      "url": "https://i.ytimg.com/vi/mIIqpQvEkH8/maxresdefault.jpg",
+      "cache_path": "files/d5cc745275884a7e8d35d60a9eeab7e96e184e0ee91be4c1ed2e11447a4c6f0c.jpg",
+      "content_type": "image/jpeg",
+      "size": 121231,
+      "sha256": "4c0e35ad2f74870fabd7a91e90618a4aaddf32dfc809cfd612c4f1b075081aa1",
+      "source_docs": [
+        "youtube/ai/2026-12-09.md"
+      ]
+    },
+    {
       "url": "https://i.ytimg.com/vi/mIL4sZa8M0E/maxresdefault.jpg",
       "cache_path": "files/b6a5988e0c24a54a3c67f7f0febce46ce1de152dd33f8c80b196e891a037c14c.jpg",
       "content_type": "image/jpeg",
@@ -32102,6 +32167,16 @@
       "sha256": "929e81d2e276b1725b9f85f61016b9c4e2f9ce5c4e14c3ab726fce3e6269aa42",
       "source_docs": [
         "youtube/ai/2026-10-24.md"
+      ]
+    },
+    {
+      "url": "https://i.ytimg.com/vi/oYPrhYiPaMY/maxresdefault.jpg",
+      "cache_path": "files/c0f66f572b5d421dfe13cbd0678d9af575d471c183a45d77f0eeec0a58d2840b.jpg",
+      "content_type": "image/jpeg",
+      "size": 169158,
+      "sha256": "e7203ce724c9cbd4aa6027b8c1dd210439ca2f13f5610ff6524635e69e349bbd",
+      "source_docs": [
+        "youtube/ai/2026-12-09.md"
       ]
     },
     {
@@ -76759,6 +76834,16 @@
       ]
     },
     {
+      "url": "https://preview.redd.it/5ujn0pwdvd6i1.png?width=1745&format=png&auto=webp&s=14667925cb0427393f844ddd7b5a4d028e0e38e4",
+      "cache_path": "files/a9cff2943145d1d2092cb0d09b76e0531d7cdad625d0043d4db4b2abab2faaf7.png",
+      "content_type": "image/png",
+      "size": 371533,
+      "sha256": "0fa9a8fd8cd3007d5b549b027b47ad169e50fae7d23d15140fb1173774bf8013",
+      "source_docs": [
+        "reddit/ai-coding/2026-12-09.md"
+      ]
+    },
+    {
       "url": "https://preview.redd.it/5um1npwa7mjh1.png?width=1344&format=png&auto=webp&s=5b281d79cecd3df0c2e0505ca6d4d396ec12fc76",
       "cache_path": "files/75a0d71a479be0c6e89b5feabb5b6e41fa55f735c4a05dee38124c9f8e6769bf.png",
       "content_type": "image/png",
@@ -77816,6 +77901,16 @@
       "source_docs": [
         "reddit/ai-coding/2026-04-21.md",
         "reddit/ai-coding/2026-04-22.md"
+      ]
+    },
+    {
+      "url": "https://preview.redd.it/8h1aw883wd6i1.png?width=1050&format=png&auto=webp&s=2f64a75b0278f8ab7162915f45dff9c207520d7b",
+      "cache_path": "files/c314fc3db043189d3f3386b50f196228ee0268ecac051f9f2fe8dfa3cb7b0b8c.png",
+      "content_type": "image/png",
+      "size": 123512,
+      "sha256": "19d28b92956234dfbee14baf9060f31fe9b80d73b9a24929421d355df4c5f507",
+      "source_docs": [
+        "reddit/ai-coding/2026-12-09.md"
       ]
     },
     {
@@ -85029,7 +85124,8 @@
       "size": 118781,
       "sha256": "55c855631528d56c4a0d6da9cef82d3f7b96e56199b8b660e8c2851a5cdb62a8",
       "source_docs": [
-        "reddit/ai-coding/2026-12-08.md"
+        "reddit/ai-coding/2026-12-08.md",
+        "reddit/ai-coding/2026-12-09.md"
       ]
     },
     {
@@ -90064,6 +90160,11 @@
       "url": "https://preview.redd.it/wqqage52nlvg1.png?width=924&format=png&auto=webp&s=0f1f96f8aec1ee0855764216ec971c3f75364c5c",
       "status": "error",
       "error": "HTTP 403"
+    },
+    {
+      "url": "https://preview.redd.it/y8j5wzeuzc6i1.png?width=1920&format=png&auto=webp&s=65111deed9e75604782125c23661746dcff1052d",
+      "status": "error",
+      "error": "HTTP 404"
     },
     {
       "url": "https://preview.redd.it/z7t6x7jnjndh1.jpeg?width=1600&format=pjpg&auto=webp&s=8216c14df2d17b18c6e8dbe50d851cf42192d7eb",
